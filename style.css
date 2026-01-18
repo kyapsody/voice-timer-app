@@ -1,0 +1,128 @@
+:root {
+    --bg-color: #f0f4f8;
+    --card-bg: #ffffff;
+    --text-primary: #2d3748;
+    --text-secondary: #718096;
+    --accent-color: #3182ce;
+    --accent-hover: #2b6cb0;
+    --danger-color: #e53e3e;
+    --success-color: #38a169;
+    --font-mono: 'Roboto Mono', monospace;
+    --font-base: 'Noto Sans JP', sans-serif;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: var(--font-base);
+    background-color: var(--bg-color);
+    color: var(--text-primary);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+
+.container {
+    background-color: var(--card-bg);
+    padding: 3rem;
+    border-radius: 16px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.05);
+    width: 100%;
+    max-width: 500px;
+    text-align: center;
+}
+
+header h1 {
+    font-size: 1.2rem;
+    color: var(--text-secondary);
+    margin-bottom: 2rem;
+    font-weight: normal;
+}
+
+.time-display {
+    margin-bottom: 2.5rem;
+}
+
+.label {
+    font-size: 0.9rem;
+    color: var(--text-secondary);
+    margin-bottom: 0.5rem;
+}
+
+.main-time {
+    font-family: var(--font-mono);
+    font-size: 4rem;
+    font-weight: 700;
+    line-height: 1;
+    color: var(--text-primary);
+    letter-spacing: -2px;
+}
+
+.countdown-display {
+    background-color: #edf2f7;
+    padding: 1.5rem;
+    border-radius: 12px;
+    margin-bottom: 2.5rem;
+}
+
+.next-info {
+    font-weight: bold;
+    color: var(--accent-color);
+    margin-bottom: 0.5rem;
+}
+
+.sub-time {
+    font-family: var(--font-mono);
+    font-size: 2.5rem;
+    color: var(--text-primary);
+}
+
+.controls {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 1rem;
+}
+
+.toggle-btn {
+    border: none;
+    padding: 1rem 3rem;
+    font-size: 1.2rem;
+    border-radius: 50px;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    transition: all 0.3s ease;
+    font-family: var(--font-base);
+    font-weight: bold;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+/* OFF状態 */
+.toggle-btn.off {
+    background-color: var(--text-secondary);
+    color: white;
+}
+
+/* ON状態 */
+.toggle-btn.on {
+    background-color: var(--success-color);
+    color: white;
+    transform: scale(1.05);
+    box-shadow: 0 6px 12px rgba(56, 161, 105, 0.3);
+}
+
+.toggle-btn:hover {
+    filter: brightness(1.1);
+}
+
+.status-msg {
+    font-size: 0.8rem;
+    color: var(--text-secondary);
+}

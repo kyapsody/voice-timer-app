@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="ja">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Voice Timer</title>
+    <!-- 視認性の高いGoogle Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Roboto+Mono:wght@400;700&family=Noto+Sans+JP:wght@400;700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="container">
+        <header>
+            <h1>PC作業用ボイス時報</h1>
+        </header>
+
+        <main>
+            <!-- 現在時刻セクション -->
+            <section class="time-display">
+                <p class="label">現在の時刻</p>
+                <div id="currentTime" class="main-time">--:--:--</div>
+            </section>
+
+            <!-- カウントダウンセクション -->
+            <section class="countdown-display">
+                <p class="label">次のお知らせまで</p>
+                <div id="nextAlertInfo" class="next-info">--時のお知らまで</div>
+                <div id="countdown" class="sub-time">--:--</div>
+            </section>
+
+            <!-- コントロール -->
+            <section class="controls">
+                <button id="toggleSoundBtn" class="toggle-btn off">
+                    <span class="icon">🔇</span>
+                    <span class="text">音声OFF</span>
+                </button>
+                <p class="status-msg">※最初はOFFになっています。ボタンを押してONにしてください。</p>
+            </section>
+        </main>
+    </div>
+    <script src="script.js"></script>
+</body>
+
+</html>
